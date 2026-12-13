@@ -12,6 +12,14 @@ sob orientação do professor Ian R. Cunha.
 Desenvolver um sistema web voltado ao gerenciamento
 de reservas e agendamentos de barbearia.
 
+## Tecnologias utilizadas
+
+- PHP 8.2
+- SQL
+- MySQL
+- Docker
+- Git e GitHub
+
 ## Integrantes
 
 - Guilherme Antonio Garcia do Nascimento
